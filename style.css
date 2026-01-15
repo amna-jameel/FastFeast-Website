@@ -18,6 +18,7 @@
   --text-dark: #222831;
   --text-light: #fff;
   --text-gray: #f1f2f3;
+  --gray:#838383;
 }
 
 /* COMMON ELEMENTS */
@@ -408,7 +409,7 @@ span {
 }
 input[type="date"],
 .select {
-  color: var(--text-gray);
+  color: var(--gray);
 }
 input {
   height: 45px;
@@ -418,7 +419,7 @@ input {
   font-size: 16px;
   border-radius: 5px;
   outline: none;
-  border: 1px solid var(--text-gray);
+  border: 1px solid var(--gray);
 }
 .select {
   height: 45px;
@@ -428,7 +429,7 @@ input {
   font-size: 16px;
   border-radius: 5px;
   outline: none;
-  border: 1px solid var(--text-gray);
+  border: 1px solid var(--gray);
 }
 .contact-btn {
   margin: 20px;
