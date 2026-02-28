@@ -1,407 +1,418 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- font awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <!-- google font  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Unicase:wght@300;400;500;600;700&family=Dancing+Script&family=Homemade+Apple&family=Lavishly+Yours&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
-    <!-- styling -->
-    <link rel="stylesheet" href="style.css" />
-    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
-    <title>FastFeast</title>
-  </head>
 
-  <body>
-    <!-- main-container for nav and hero section  -->
-    <div class="container">
-      <nav class="main-nav">
-        <div class="nav-card">
-          <a class="logo" href="index.html">FastFeast</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- google font  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Unicase:wght@300;400;500;600;700&family=Dancing+Script&family=Homemade+Apple&family=Lavishly+Yours&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <!-- styling -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+  <title>FastFeast</title>
+</head>
+
+<body>
+  <!-- main-container for nav and hero section  -->
+  <div class="container">
+   <nav class="main-nav">
+  <div class="nav-card">
+    <a class="logo" href="index.html">FastFeast</a>
+  </div>
+
+  <!-- Nav links + icons + button wrapped together -->
+  <div class="nav-menu">
+    <div class="nav-card2">
+      <a class="nav-link" id="active" href="index.html">Home</a>
+      <a class="nav-link" href="#ourmenu">Our Menu</a>
+      <a class="nav-link" href="#ourabout">About Us</a>
+      <a class="nav-link" href="#book">Reserve Table</a>
+    </div>
+
+    <div class="nav-card3">
+      <div class="icons">
+        <i class="fa-solid fa-user icon"></i>
+        <i class="fa-solid fa-cart-arrow-down icon"></i>
+        <i class="fa-solid fa-magnifying-glass icon"></i>
+      </div>
+      <button class="nav-btn">Order Online</button>
+    </div>
+  </div>
+
+  <!-- Hamburger icon -->
+  <div class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</nav>
+    <!-- hero section  -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-head">Delicious Fast Food</h1>
+        <p class="hero-para">
+          Feast on our juicy burgers, golden fries, and cheesy pizzas made
+          with fresh ingredients. Experience speedy service and flavors that
+          linger in every bite.
+        </p>
+        <button class="nav-btn">Order Now</button>
+      </div>
+    </section>
+  </div>
+  <!-- sales cards section  -->
+  <section class="cards-section">
+    <div class="card-container">
+      <div class="card1">
+        <div class="card-img">
+          <img class="cardimg" src="images/card1.jpeg" alt="burger" />
         </div>
-        <div class="nav-card2">
-          <a class="nav-link" id="active" href="index.html">Home</a>
-          <a class="nav-link" href="#ourmenu">Our Menu</a>
-          <a class="nav-link" href="#ourabout">About Us</a>
-          <a class="nav-link" href="#book">Reserve Table</a>
-        </div>
-        <div class="nav-card3">
-          <div class="icons">
-            <i class="fa-solid fa-user icon"></i>
-            <i class="fa-solid fa-cart-arrow-down icon"></i>
-            <i class="fa-solid fa-magnifying-glass icon"></i>
-          </div>
-          <button class="nav-btn">Order Online</button>
-        </div>
-      </nav>
-      <!-- hero section  -->
-      <section class="hero-section">
-        <div class="hero-content">
-          <h1 class="hero-head">Delicious Fast Food</h1>
-          <p class="hero-para">
-            Feast on our juicy burgers, golden fries, and cheesy pizzas made
-            with fresh ingredients. Experience speedy service and flavors that
-            linger in every bite.
-          </p>
+        <div class="card-content">
+          <p class="card-head">Tasty Thursdays</p>
+          <p class="discount"><span>20%</span> Off on Burgers</p>
           <button class="nav-btn">Order Now</button>
         </div>
-      </section>
+      </div>
+      <div class="card1">
+        <div class="card-img">
+          <img class="cardimg" src="images/card2.jpeg" alt="burger" />
+        </div>
+        <div class="card-content">
+          <p class="card-head">Pizza Days</p>
+          <p class="discount"><span>15%</span> Off on Pizzas</p>
+          <button class="nav-btn">Order Now</button>
+        </div>
+      </div>
     </div>
-    <!-- sales cards section  -->
-    <section class="cards-section">
-      <div class="card-container">
-        <div class="card1">
-          <div class="card-img">
-            <img class="cardimg" src="images/card1.jpeg" alt="burger" />
-          </div>
-          <div class="card-content">
-            <p class="card-head">Tasty Thursdays</p>
-            <p class="discount"><span>20%</span> Off on Burgers</p>
-            <button class="nav-btn">Order Now</button>
-          </div>
+  </section>
+  <!-- menu section  -->
+  <section id="ourmenu" class="menu-section">
+    <h1 class="menu-head">Our Menu</h1>
+    <div class="menu-links">
+      <a href="" class="menulink alllink">All</a>
+      <a href="" class="menulink">Burger</a>
+      <a href="" class="menulink">Pizza</a>
+      <a href="" class="menulink">Pasta</a>
+      <a href="" class="menulink">Fries</a>
+    </div>
+    <!-- menu cards  -->
+    <div class="menu-container">
+      <div class="menu-card">
+        <div class="cardp1">
+          <img src="images/pizza1.png" alt="pizza" class="menu-img" />
         </div>
-        <div class="card1">
-          <div class="card-img">
-            <img class="cardimg" src="images/card2.jpeg" alt="burger" />
-          </div>
-          <div class="card-content">
-            <p class="card-head">Pizza Days</p>
-            <p class="discount"><span>15%</span> Off on Pizzas</p>
-            <button class="nav-btn">Order Now</button>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- menu section  -->
-    <section id="ourmenu" class="menu-section">
-      <h1 class="menu-head">Our Menu</h1>
-      <div class="menu-links">
-        <a href="" class="menulink alllink">All</a>
-        <a href="" class="menulink">Burger</a>
-        <a href="" class="menulink">Pizza</a>
-        <a href="" class="menulink">Pasta</a>
-        <a href="" class="menulink">Fries</a>
-      </div>
-      <!-- menu cards  -->
-      <div class="menu-container">
-        <div class="menu-card">
-          <div class="cardp1">
-            <img src="images/pizza1.png" alt="pizza" class="menu-img" />
-          </div>
-          <div class="cardp2">
-            <p class="menu-card-head">Creamy Veg Pizza</p>
-            <p class="menu-para">
-              Creamy sauce pizza topped with sweet corn, herbs, and cheese baked
-              on a crispy base.
-            </p>
-            <div class="card-end">
-              <p class="price">$20</p>
-              <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
-            </div>
-          </div>
-        </div>
-        <div class="menu-card">
-          <div class="cardp1">
-            <img src="images/burger1.png" alt="Burger" class="menu-img" />
-          </div>
-          <div class="cardp2">
-            <p class="menu-card-head">Big Loaded Burger</p>
-            <p class="menu-para">
-              Double-layer juicy burger with fresh lettuce, tomatoes, cheese,
-              and a soft toasted bun.
-            </p>
-            <div class="card-end">
-              <p class="price">$15</p>
-              <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
-            </div>
-          </div>
-        </div>
-        <div class="menu-card">
-          <div class="cardp1">
-            <img src="images/pizza2.png" alt="pizza" class="menu-img" />
-          </div>
-          <div class="cardp2">
-            <p class="menu-card-head">Veggie Pizza</p>
-            <p class="menu-para">
-              Fresh vegetable pizza loaded with olives, peppers, onions, and
-              mozzarella cheese.
-            </p>
-            <div class="card-end">
-              <p class="price">$20</p>
-              <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="menu-container">
-        <div class="menu-card">
-          <div class="cardp1">
-            <img src="images/pasta1.png" alt="Pasta" class="menu-img" />
-          </div>
-          <div class="cardp2">
-            <p class="menu-card-head">Delicious Pasta</p>
-            <p class="menu-para">
-              Italian-style pasta mixed with fresh vegetables in a rich, creamy
-              sauce.
-            </p>
-            <div class="card-end">
-              <p class="price">$30</p>
-              <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
-            </div>
-          </div>
-        </div>
-        <div class="menu-card">
-          <div class="cardp1">
-            <img src="images/fries1.png" alt="fries" class="menu-img" />
-          </div>
-          <div class="cardp2">
-            <p class="menu-card-head">French Fries</p>
-            <p class="menu-para">
-              Golden crispy fries served hot and lightly seasoned for the
-              perfect crunch.
-            </p>
-            <div class="card-end">
-              <p class="price">$15</p>
-              <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
-            </div>
-          </div>
-        </div>
-        <div class="menu-card">
-          <div class="cardp1">
-            <img src="images/pizza3.png" alt="pizza" class="menu-img" />
-          </div>
-          <div class="cardp2">
-            <p class="menu-card-head">Classic Veg Pizza</p>
-            <p class="menu-para">
-              Classic thin-crust pizza topped with fresh veggies and cheesy
-              goodness.
-            </p>
-            <div class="card-end">
-              <p class="price">$20</p>
-              <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="menu-container">
-        <div class="menu-card">
-          <div class="cardp1">
-            <img src="images/pizza3.png" alt="pizza" class="menu-img" />
-          </div>
-          <div class="cardp2">
-            <p class="menu-card-head">Veg Pizza</p>
-            <p class="menu-para">
-              Oven-baked pizza with colorful vegetable toppings and rich tomato
-              sauce.
-            </p>
-            <div class="card-end">
-              <p class="price">$20</p>
-              <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
-            </div>
-          </div>
-        </div>
-        <div class="menu-card">
-          <div class="cardp1">
-            <img src="images/burger3.png" alt="Burger" class="menu-img" />
-          </div>
-          <div class="cardp2">
-            <p class="menu-card-head">Simple Burger</p>
-            <p class="menu-para">
-              Classic burger with a juicy patty, fresh lettuce, tomato, and
-              creamy sauce.
-            </p>
-            <div class="card-end">
-              <p class="price">$15</p>
-              <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
-            </div>
-          </div>
-        </div>
-        <div class="menu-card">
-          <div class="cardp1">
-            <img src="images/pizza2.png" alt="pizza" class="menu-img" />
-          </div>
-          <div class="cardp2">
-            <p class="menu-card-head">Premium Veg Pizza</p>
-            <p class="menu-para">
-              Premium veggie pizza topped with olives, peppers, herbs, and
-              melted cheese.
-            </p>
-            <div class="card-end">
-              <p class="price">$22</p>
-              <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="menu-btn">
-        <button class="menubtn">See more</button>
-      </div>
-    </section>
-
-    <!-- About section  -->
-    <section class="about-section" id="ourabout">
-      <div class="about-container">
-        <div class="aboutimg">
-          <img src="images/about.png" alt="burger" class="about-img" />
-        </div>
-        <div class="about-content">
-          <h1 class="about-head">We Are FastFeast</h1>
-          <p class="about-para">
-            At FastFeast, we are passionate about serving delicious fast food
-            made with quality ingredients and fresh flavors. From juicy burgers
-            and crispy fries to freshly baked pizzas, every item on our menu is
-            crafted to satisfy your cravings.
-            <br />
-            We believe great food should be fast, affordable, and unforgettable.
-            That’s why we focus on bold taste, quick service, and a welcoming
-            experience for every customer. Whether you’re dining in or ordering
-            on the go, FastFeast is your go-to place for comfort food done
-            right.
+        <div class="cardp2">
+          <p class="menu-card-head">Creamy Veg Pizza</p>
+          <p class="menu-para">
+            Creamy sauce pizza topped with sweet corn, herbs, and cheese baked
+            on a crispy base.
           </p>
-          <button class="nav-btn">Read More</button>
-        </div>
-      </div>
-    </section>
-    <!-- not a contact us section actually a booking section but too lazy to edit all that stuff so yes its contact / book section  -->
-
-    <section class="contact-section" id="book">
-      <div class="contact-container">
-        <div class="contact-card">
-          <h1 class="about-head contact-head">Book A Table</h1>
-          <input type="text" name="Name" placeholder="Your Name" id="" />
-          <br />
-          <input type="tel" name="phone" placeholder="Phone Number" id="" />
-          <br />
-          <input type="email" name="email" placeholder="Your Email" />
-          <br />
-          <select class="select" name="persons" id="">
-            <option value="common">How many persons?</option>
-            <option value="">2</option>
-            <option value="">3</option>
-            <option value="">4</option>
-            <option value="">5</option>
-            <option value="">more than 5</option>
-          </select>
-          <br />
-          <input type="date" name="date" id="" />
-          <br />
-          <button class="nav-btn contact-btn">Book now</button>
-        </div>
-        <div class="contact-card">
-          <!-- map  -->
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111256.59449679207!2d71.60760928829154!3d29.377064566863567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b90c46c611ad5%3A0xfcdf0da8e103f862!2sBahawalpur%2C%20Pakistan!5e0!3m2!1sen!2s!4v1768322391372!5m2!1sen!2s"
-            width="600"
-            height="450"
-            style="border: 0"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-          ></iframe>
-        </div>
-      </div>
-    </section>
-
-    <!-- client reveiw section  -->
-    <section class="review-section">
-      <h1 class="menu-head">What Says Our Customers</h1>
-      <div class="card-container">
-        <div class="customer-card">
-          <div class="card-content">
-            <p class="customer-review">
-              “The food at FastFeast is absolutely delicious! The burgers are
-              juicy, the fries are crispy, and everything tastes fresh. Fast
-              service and great quality every time.”
-            </p>
-            <p class="customer-name">moana mickal</p>
-            <p class="customer-title">Happy Customer</p>
-          </div>
-        </div>
-        <div class="customer-card">
-          <div class="card-content">
-            <p class="customer-review">
-              “FastFeast never disappoints. The pizza was perfectly baked with
-              amazing flavor, and the staff was very friendly. Definitely one of
-              my favorite places.”
-            </p>
-            <p class="customer-name">Alex Johnson</p>
-            <p class="customer-title">Verified Customer</p>
+          <div class="card-end">
+            <p class="price">$20</p>
+            <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
           </div>
         </div>
       </div>
-      <!-- client images  -->
-      <div class="client-container">
-        <div class="client">
-          <img src="images/client1.jpg" alt="client" class="client1" />
+      <div class="menu-card">
+        <div class="cardp1">
+          <img src="images/burger1.png" alt="Burger" class="menu-img" />
         </div>
-        <div class="client">
-          <img src="images/client2.jpg" alt="client" class="client2" />
-        </div>
-      </div>
-      <!-- slide/swipe buttons  -->
-      <div class="client-icons">
-        <i class="fa-solid fa-angle-left clienticon"></i>
-        <i class="fa-solid fa-angle-right clienticon"></i>
-      </div>
-    </section>
-    <!-- footer section  -->
-    <section class="footer-section">
-      <div class="footer1">
-        <p class="footer-main">Get In Touch</p>
-        <p class="footer-contact">
-          <i class="fa-solid fa-location-dot footer-icons"></i>123 Flavor
-          Street, Food City
-        </p>
-        <p class="footer-contact">
-          <i class="fa-solid fa-phone footer-icons"></i>+92 300 1234567
-        </p>
-        <p class="footer-contact">
-          <i class="fa-solid fa-envelope footer-icons"></i>contact@fastfeast.com
-        </p>
-      </div>
-
-      <div class="footer2">
-        <p class="footer-main footer-main2">FastFeast</p>
-        <p class="footer-content">
-          At FastFeast, we serve delicious fast food made with fresh ingredients
-          and bold flavors. Every burger, pizza, and fry is crafted to bring a
-          smile to your taste buds. Quality, taste, and happiness are our top
-          priorities.
-        </p>
-        <div class="social-media">
-          <i class="fa-brands fa-twitter social"></i>
-          <i class="fa-brands fa-instagram social"></i>
-          <i class="fa-brands fa-facebook-f social"></i>
-          <i class="fa-brands fa-pinterest-p social"></i>
-          <i class="fa-brands fa-linkedin-in social"></i>
+        <div class="cardp2">
+          <p class="menu-card-head">Big Loaded Burger</p>
+          <p class="menu-para">
+            Double-layer juicy burger with fresh lettuce, tomatoes, cheese,
+            and a soft toasted bun.
+          </p>
+          <div class="card-end">
+            <p class="price">$15</p>
+            <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
+          </div>
         </div>
       </div>
-
-      <div class="footer1">
-        <p class="footer-main">Opening Hours</p>
-        <p style="text-align: center; line-height: 1.6" class="footer-content">
-          Every Day <br />
-          10:00 AM – 11:00 PM
-        </p>
+      <div class="menu-card">
+        <div class="cardp1">
+          <img src="images/pizza2.png" alt="pizza" class="menu-img" />
+        </div>
+        <div class="cardp2">
+          <p class="menu-card-head">Veggie Pizza</p>
+          <p class="menu-para">
+            Fresh vegetable pizza loaded with olives, peppers, onions, and
+            mozzarella cheese.
+          </p>
+          <div class="card-end">
+            <p class="price">$20</p>
+            <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
+          </div>
+        </div>
       </div>
-    </section>
-    <!-- copyright  -->
-    <div class="copyright">
-      <p class="copy">&copy;2026 All Rights Reserved By FastFeast</p>
     </div>
-  </body>
+
+    <div class="menu-container">
+      <div class="menu-card">
+        <div class="cardp1">
+          <img src="images/pasta1.png" alt="Pasta" class="menu-img" />
+        </div>
+        <div class="cardp2">
+          <p class="menu-card-head">Delicious Pasta</p>
+          <p class="menu-para">
+            Italian-style pasta mixed with fresh vegetables in a rich, creamy
+            sauce.
+          </p>
+          <div class="card-end">
+            <p class="price">$30</p>
+            <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="cardp1">
+          <img src="images/fries1.png" alt="fries" class="menu-img" />
+        </div>
+        <div class="cardp2">
+          <p class="menu-card-head">French Fries</p>
+          <p class="menu-para">
+            Golden crispy fries served hot and lightly seasoned for the
+            perfect crunch.
+          </p>
+          <div class="card-end">
+            <p class="price">$15</p>
+            <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="cardp1">
+          <img src="images/pizza3.png" alt="pizza" class="menu-img" />
+        </div>
+        <div class="cardp2">
+          <p class="menu-card-head">Classic Veg Pizza</p>
+          <p class="menu-para">
+            Classic thin-crust pizza topped with fresh veggies and cheesy
+            goodness.
+          </p>
+          <div class="card-end">
+            <p class="price">$20</p>
+            <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-container">
+      <div class="menu-card">
+        <div class="cardp1">
+          <img src="images/pizza3.png" alt="pizza" class="menu-img" />
+        </div>
+        <div class="cardp2">
+          <p class="menu-card-head">Veg Pizza</p>
+          <p class="menu-para">
+            Oven-baked pizza with colorful vegetable toppings and rich tomato
+            sauce.
+          </p>
+          <div class="card-end">
+            <p class="price">$20</p>
+            <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="cardp1">
+          <img src="images/burger3.png" alt="Burger" class="menu-img" />
+        </div>
+        <div class="cardp2">
+          <p class="menu-card-head">Simple Burger</p>
+          <p class="menu-para">
+            Classic burger with a juicy patty, fresh lettuce, tomato, and
+            creamy sauce.
+          </p>
+          <div class="card-end">
+            <p class="price">$15</p>
+            <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="cardp1">
+          <img src="images/pizza2.png" alt="pizza" class="menu-img" />
+        </div>
+        <div class="cardp2">
+          <p class="menu-card-head">Premium Veg Pizza</p>
+          <p class="menu-para">
+            Premium veggie pizza topped with olives, peppers, herbs, and
+            melted cheese.
+          </p>
+          <div class="card-end">
+            <p class="price">$22</p>
+            <i class="fa-solid fa-cart-arrow-down menu-icon"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="menu-btn">
+      <button class="menubtn">See more</button>
+    </div>
+  </section>
+
+  <!-- About section  -->
+  <section class="about-section" id="ourabout">
+    <div class="about-container">
+      <div class="aboutimg">
+        <img src="images/about.png" alt="burger" class="about-img" />
+      </div>
+      <div class="about-content">
+        <h1 class="about-head">We Are FastFeast</h1>
+        <p class="about-para">
+          At FastFeast, we are passionate about serving delicious fast food
+          made with quality ingredients and fresh flavors. From juicy burgers
+          and crispy fries to freshly baked pizzas, every item on our menu is
+          crafted to satisfy your cravings.
+          <br />
+          We believe great food should be fast, affordable, and unforgettable.
+          That’s why we focus on bold taste, quick service, and a welcoming
+          experience for every customer. Whether you’re dining in or ordering
+          on the go, FastFeast is your go-to place for comfort food done
+          right.
+        </p>
+        <button class="nav-btn">Read More</button>
+      </div>
+    </div>
+  </section>
+  <!-- not a contact us section actually a booking section but too lazy to edit all that stuff so yes its contact / book section  -->
+
+  <section class="contact-section" id="book">
+    <div class="contact-container">
+      <div class="contact-card">
+        <h1 class="about-head contact-head">Book A Table</h1>
+        <input type="text" name="Name" placeholder="Your Name" id="" />
+        <br />
+        <input type="tel" name="phone" placeholder="Phone Number" id="" />
+        <br />
+        <input type="email" name="email" placeholder="Your Email" />
+        <br />
+        <select class="select" name="persons" id="">
+          <option value="common">How many persons?</option>
+          <option value="">2</option>
+          <option value="">3</option>
+          <option value="">4</option>
+          <option value="">5</option>
+          <option value="">more than 5</option>
+        </select>
+        <br />
+        <input type="date" name="date" id="" />
+        <br />
+        <button class="nav-btn contact-btn">Book now</button>
+      </div>
+      <div class="contact-card">
+        <!-- map  -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111256.59449679207!2d71.60760928829154!3d29.377064566863567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b90c46c611ad5%3A0xfcdf0da8e103f862!2sBahawalpur%2C%20Pakistan!5e0!3m2!1sen!2s!4v1768322391372!5m2!1sen!2s"
+          width="600" height="450" style="border: 0" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- client reveiw section  -->
+  <section class="review-section">
+    <h1 class="menu-head">What Says Our Customers</h1>
+    <div class="card-container">
+      <div class="customer-card">
+        <div class="card-content">
+          <p class="customer-review">
+            “The food at FastFeast is absolutely delicious! The burgers are
+            juicy, the fries are crispy, and everything tastes fresh. Fast
+            service and great quality every time.”
+          </p>
+          <p class="customer-name">moana mickal</p>
+          <p class="customer-title">Happy Customer</p>
+        </div>
+      </div>
+      <div class="customer-card">
+        <div class="card-content">
+          <p class="customer-review">
+            “FastFeast never disappoints. The pizza was perfectly baked with
+            amazing flavor, and the staff was very friendly. Definitely one of
+            my favorite places.”
+          </p>
+          <p class="customer-name">Alex Johnson</p>
+          <p class="customer-title">Verified Customer</p>
+        </div>
+      </div>
+    </div>
+    <!-- client images  -->
+    <div class="client-container">
+      <div class="client">
+        <img src="images/client1.jpg" alt="client" class="client1" />
+      </div>
+      <div class="client">
+        <img src="images/client2.jpg" alt="client" class="client2" />
+      </div>
+    </div>
+    <!-- slide/swipe buttons  -->
+    <div class="client-icons">
+      <i class="fa-solid fa-angle-left clienticon"></i>
+      <i class="fa-solid fa-angle-right clienticon"></i>
+    </div>
+  </section>
+  <!-- footer section  -->
+  <section class="footer-section">
+    <div class="footer1">
+      <p class="footer-main">Get In Touch</p>
+      <p class="footer-contact">
+        <i class="fa-solid fa-location-dot footer-icons"></i>123 Flavor
+        Street, Food City
+      </p>
+      <p class="footer-contact">
+        <i class="fa-solid fa-phone footer-icons"></i>+92 300 1234567
+      </p>
+      <p class="footer-contact">
+        <i class="fa-solid fa-envelope footer-icons"></i>contact@fastfeast.com
+      </p>
+    </div>
+
+    <div class="footer2">
+      <p class="footer-main footer-main2">FastFeast</p>
+      <p class="footer-content">
+        At FastFeast, we serve delicious fast food made with fresh ingredients
+        and bold flavors. Every burger, pizza, and fry is crafted to bring a
+        smile to your taste buds. Quality, taste, and happiness are our top
+        priorities.
+      </p>
+      <div class="social-media">
+        <i class="fa-brands fa-twitter social"></i>
+        <i class="fa-brands fa-instagram social"></i>
+        <i class="fa-brands fa-facebook-f social"></i>
+        <i class="fa-brands fa-pinterest-p social"></i>
+        <i class="fa-brands fa-linkedin-in social"></i>
+      </div>
+    </div>
+
+    <div class="footer1">
+      <p class="footer-main">Opening Hours</p>
+      <p style="text-align: center; line-height: 1.6" class="footer-content">
+        Every Day <br />
+        10:00 AM – 11:00 PM
+      </p>
+    </div>
+  </section>
+  <!-- copyright  -->
+  <div class="copyright">
+    <p class="copy">&copy;2026 All Rights Reserved By FastFeast</p>
+  </div>
+</body>
+
 </html>
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const navMenu = document.querySelector('.nav-menu');
+
+  hamburger.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+    hamburger.querySelector('i').classList.toggle('fa-x'); // optional X toggle
+  });
+</script>
