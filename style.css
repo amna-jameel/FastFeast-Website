@@ -15,23 +15,16 @@
     sans-serif;
 }
 :root {
-  /* main colors */
   --black: #0a0a0c;
   --white: #f8f9f9;
-
-  /* theme / highlight colors */
   --orange: #e99d2f;
   --dark-orange: #b47722;
   --brown: #5c3b28;
-
-  /* text colors */
   --text-dark: #222831;
   --text-light: #fff;
   --text-gray: #f1f2f3;
   --gray: #838383;
 }
-
-/* COMMON ELEMENTS */
 
 a {
   text-decoration: none;
@@ -47,8 +40,6 @@ span {
   font-size: 40px;
 }
 
-/* CONTAINER & BACKGROUND */
-
 .container {
   background-image: url(images/hero-bg.jpg);
   background-position: center;
@@ -58,8 +49,6 @@ span {
   width: 100%;
   height: 600px;
 }
-
-/* NAVIGATION BAR */
 
 .main-nav {
   display: flex;
@@ -133,7 +122,6 @@ span {
   color: var(--orange);
   cursor: pointer;
 }
-/* HERO SECTION */
 
 .hero-section {
   height: 500px;
@@ -184,8 +172,6 @@ span {
   padding-bottom: 20px;
 }
 
-/* CARDS SECTION */
-
 .cards-section {
   padding: 60px;
 }
@@ -213,8 +199,6 @@ span {
   border-radius: 8px;
 }
 
-/* CARD IMAGE & HOVER */
-
 .card-img {
   height: 170px;
   border-radius: 100%;
@@ -231,8 +215,6 @@ span {
   transform: scale(1.1);
 }
 
-/* CARD CONTENT */
-
 .card-head {
   font-family: "dancing script", serif;
   font-size: 25px;
@@ -243,7 +225,6 @@ span {
   padding-top: 10px;
   padding-bottom: 10px;
 }
-/* menu section */
 
 .menu-head {
   font-family: "dancing script", serif;
@@ -266,7 +247,6 @@ span {
   font-size: 18px;
   height: 30px;
   width: 80px;
-  /* border: 1px solid black; */
   text-align: center;
   border-radius: 25px;
   display: flex;
@@ -366,7 +346,7 @@ span {
   background-color: var(--dark-orange);
   cursor: pointer;
 }
-/* about section */
+
 .about-section {
   background-color: var(--text-dark);
   padding: 80px;
@@ -395,7 +375,6 @@ span {
   font-family: "dancing script", serif;
   font-size: 40px;
   font-weight: 500;
-
   margin-top: 20px;
 }
 .about-para {
@@ -405,7 +384,6 @@ span {
   font-size: 17px;
 }
 
-/* book / contact form section */
 .contact-section {
   padding: 50px;
 }
@@ -457,7 +435,6 @@ iframe {
   border-radius: 20px;
 }
 
-/* Clients review cards */
 .review-section {
   padding: 25px;
 }
@@ -524,7 +501,6 @@ iframe {
   cursor: pointer;
 }
 
-/* footer-section */
 .footer-section {
   height: 380px;
   background-color: var(--text-dark);
@@ -588,7 +564,7 @@ iframe {
   font-size: 40px;
   font-weight: 500;
 }
-/* copyright */
+
 .copyright {
   margin-top: 0px;
   background-color: var(--text-dark);
@@ -600,283 +576,451 @@ iframe {
   cursor: pointer;
   padding-bottom: 20px;
 }
-/* ============================= */
-/* 📲 TABLET (max-width: 1024px) */
-/* ============================= */
 
-@media (max-width: 1024px) {
-  .nav-card2 {
-    margin-left: 0;
-    gap: 20px;
-    font-size: 14px;
-  }
+/* ============================================================
+   RESPONSIVE MEDIA QUERIES
+   All original styles above are untouched.
+   ============================================================ */
 
-  .hero-content {
-    width: 80%;
-  }
-
-  .card-container,
-  .menu-container,
-  .about-container,
-  .contact-container,
-  .footer-section {
-    flex-direction: column;
-  }
-
-  .card1,
-  .menu-card,
-  .customer-card {
-    width: 90%;
-  }
-
-  input,
-  .select,
-  iframe {
-    width: 100%;
-  }
-
-  .client-container {
-    flex-direction: column;
-    gap: 40px;
-  }
-
-  .about-img {
-    height: 450px;
-  }
-  .client-icons {
-    display: none;
-  }
-  .client1,
-  .client2 {
-    display: none;
-  }
-  .contact-container {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 50px;
-    margin-left: 5px;
-    margin-right: 5px;
-  }
-  iframe {
-    width: 500px;
-  }
-  input {
-    width: 400px;
-  }
-  .footer-section {
-    flex-direction: column;
-    height: auto; /* VERY IMPORTANT */
-    padding: 40px 20px;
-    gap: 30px;
-  }
+/* Hamburger: hidden on desktop */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  color: var(--white);
+  cursor: pointer;
 }
 
-/* ============================= */
-/* 📱 MOBILE (max-width: 768px)  */
-/* ============================= */
+/* ===========================
+   TABLET  (max-width: 1024px)
+   =========================== */
+@media (max-width: 1024px) {
 
-@media (max-width: 768px) {
+  /* Navbar */
   .main-nav {
-    flex-direction: column;
-    gap: 20px;
-    height: auto;
-  }
-
-  .nav-card2 {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  .nav-card3 {
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .hero-section {
-    height: auto;
-  }
-
-  .hero-content {
-    width: 90%;
-    margin-left: 0;
+    margin-left: 16px;
+    margin-right: 16px;
     padding: 20px;
   }
-
-  .hero-head {
-    font-size: 35px;
+  .nav-card2 {
+    margin-left: 0;
+    gap: 18px;
+    font-size: 14px;
   }
-
-  .cards-section,
-  .about-section,
-  .contact-section {
-    padding: 30px;
-  }
-
-  .menu-links {
-    flex-wrap: wrap;
-    gap: 20px;
-  }
-
-  .about-img {
-    height: 300px;
-  }
-
-  .footer-section {
-    flex-direction: column;
-    height: auto;
+  .nav-menu {
     gap: 30px;
-    padding: 30px;
   }
 
-  .footer2 {
-    width: 90%;
-  }
-
-  .customer-card {
-    height: auto;
-  }
-
+  /* Hero */
   .container {
     height: auto;
     padding-bottom: 40px;
   }
-  .contact-container {
-    display: flex;
-    flex-direction: row;
+  .hero-section {
+    height: auto;
+    padding-bottom: 30px;
+  }
+  .hero-content {
+    width: 70%;
+    margin-left: 30px;
+    padding-top: 40px;
+  }
+
+  /* Sales cards */
+  .card-container {
+    flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
-    gap: 50px;
-    margin-left: 5px;
-    margin-right: 5px;
   }
-  iframe {
-    width: 300px;
+  .card1 {
+    width: 80%;
+    max-width: 560px;
+    height: auto;
+    padding: 16px;
   }
-  input {
-    width: 300px;
-  }
-}
-
-/* ============================= */
-/* 📱 SMALL MOBILE (max-width: 480px) */
-/* ============================= */
-
-@media (max-width: 480px) {
-  .hero-head {
-    font-size: 28px;
-  }
-
-  span {
-    font-size: 28px;
-  }
-
-  .logo {
-    font-size: 26px;
-  }
-
-  .menu-head,
-  .about-head {
-    font-size: 30px;
-  }
-
   .card-img,
   .cardimg {
-    height: 120px;
-  }
-  .client-icons {
-    display: none;
-  }
-  iframe {
-    height: 220px;
-    width: 300px;
-  }
-  .client1,
-  .client2 {
-    display: none;
+    height: 130px;
   }
 
-  .social {
-    height: 35px;
-    width: 35px;
+  /* Menu */
+  .menu-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .menu-card {
+    width: 300px;
+  }
+
+  /* About */
+  .about-section {
+    padding: 50px 40px;
+  }
+  .about-container {
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+  .about-img {
+    height: 380px;
+  }
+  .about-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Contact / booking */
+  .contact-section {
+    padding: 40px 20px;
   }
   .contact-container {
-    display: flex;
     flex-direction: column;
-    justify-content: center;
+    margin-left: 0;
+    margin-right: 0;
+    gap: 30px;
     align-items: center;
-    gap: 50px;
-    margin-left: 5px;
-    margin-right: 5px;
+  }
+  .contact-card {
+    width: 100%;
+    max-width: 520px;
+    box-sizing: border-box;
+  }
+  input {
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    margin: 8px 0;
+  }
+  .select {
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    margin: 8px 0;
   }
   iframe {
-    width: 300px;
+    width: 100%;
+    max-width: 520px;
+    height: 340px;
+  }
+
+  /* Reviews */
+  .customer-card {
+    width: 80%;
+    max-width: 520px;
+    height: auto;
+  }
+  .client-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 60px;
+  }
+
+  /* Footer */
+  .footer-section {
+    height: auto;
+    flex-direction: column;
+    padding: 50px 30px;
+    gap: 40px;
+    text-align: center;
+  }
+  .footer2 {
+    width: 90%;
+  }
+  .footer1 {
+    align-items: center;
   }
 }
 
-/* Hamburger hidden by default */
-.hamburger {
-  display: none;
-}
-
-/* Mobile only */
+/* ===========================
+   MOBILE  (max-width: 768px)
+   =========================== */
 @media (max-width: 768px) {
+
+  /* Navbar — hamburger layout */
   .main-nav {
     position: relative;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    padding: 16px 20px;
+    height: auto;
+    margin: 0;
   }
-
+  .hamburger {
+    display: block;
+  }
   .nav-menu {
+    display: none;
     position: absolute;
-    top: 70px;
+    top: 68px;
     left: 0;
     width: 100%;
     background-color: var(--text-dark);
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 0;
     padding: 20px 0;
-    display: none; /* hidden initially */
-    z-index: 10;
-    border-top: 1px solid var(--orange);
+    z-index: 100;
+    border-top: 2px solid var(--orange);
   }
-
   .nav-menu.active {
     display: flex;
   }
-
   .nav-card2 {
     flex-direction: column;
-    gap: 15px;
+    gap: 16px;
     align-items: center;
+    margin-left: 0;
+    font-size: 15px;
   }
-
   .nav-card3 {
     flex-direction: column;
-    gap: 15px;
-    width: 100%;
+    gap: 14px;
     align-items: center;
+    margin-top: 16px;
+  }
+  .nav-btn {
+    width: 160px;
   }
 
-  .nav-btn {
-    width: 80%;
+  /* Hero */
+  .container {
+    height: auto;
+    padding-bottom: 30px;
+  }
+  .hero-section {
+    height: auto;
+    padding-bottom: 20px;
+  }
+  .hero-content {
+    width: 90%;
+    margin-left: 16px;
+    padding-top: 30px;
+    animation: none; /* disable slide on mobile to prevent overflow */
+  }
+  .hero-head {
+    font-size: 36px;
+  }
+  .hero-para {
+    font-size: 15px;
+  }
+
+  /* Sales cards */
+  .cards-section {
+    padding: 30px 16px;
+  }
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .card1 {
+    width: 95%;
+    height: auto;
+  }
+  .card-img,
+  .cardimg {
+    height: 110px;
+  }
+
+  /* Menu */
+  .menu-links {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 0 16px;
+  }
+  .menu-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  .menu-card {
+    width: 90%;
+    max-width: 360px;
+    height: auto;
+  }
+  .cardp1 {
+    height: 180px;
+  }
+
+  /* About */
+  .about-section {
+    padding: 40px 20px;
+  }
+  .about-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .about-img {
+    height: 280px;
+    width: 100%;
+    object-fit: contain;
+  }
+  .about-content {
+    align-items: center;
     text-align: center;
   }
+  .about-head {
+    font-size: 34px;
+  }
+  .about-para {
+    font-size: 15px;
+  }
 
-  .hamburger {
-    display: block;
-    font-size: 28px;
-    color: var(--white);
-    cursor: pointer;
+  /* Contact / booking */
+  .contact-section {
+    padding: 30px 16px;
+  }
+  .contact-container {
+    flex-direction: column;
+    margin: 0;
+    gap: 24px;
+    align-items: center;
+  }
+  .contact-card {
+    width: 100%;
+    max-width: 420px;
+    box-sizing: border-box;
+    padding: 0 10px;
+  }
+  input {
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin: 8px 0;
+  }
+  .select {
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin: 8px 0;
+  }
+  iframe {
+    width: 100%;
+    max-width: 420px;
+    height: 280px;
+  }
+
+  /* Reviews */
+  .review-section {
+    padding: 20px 16px;
+  }
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .customer-card {
+    width: 95%;
+    height: auto;
+  }
+  .client-container {
+    justify-content: center;
+    gap: 40px;
+  }
+  .client1,
+  .client2 {
+    height: 80px;
+  }
+
+  /* Footer */
+  .footer-section {
+    height: auto;
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 35px;
+    text-align: center;
+  }
+  .footer2 {
+    width: 95%;
+  }
+  .footer-main2 {
+    font-size: 32px;
   }
 }
-@media (width: 1440px) {
-  .nav-menu {
-    display: flex;
-    flex-direction: row;
-    gap: 180px;
+
+/* ===========================
+   SMALL MOBILE (max-width: 480px)
+   =========================== */
+@media (max-width: 480px) {
+
+  .logo {
+    font-size: 26px;
+  }
+
+  /* Hero */
+  .hero-head {
+    font-size: 28px;
+    letter-spacing: 1px;
+  }
+  .hero-para {
+    font-size: 14px;
+  }
+  span {
+    font-size: 28px;
+  }
+
+  /* Cards */
+  .card1 {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+    text-align: center;
+  }
+  .card-img,
+  .cardimg {
+    height: 100px;
+  }
+
+  /* Menu */
+  .menu-head,
+  .about-head {
+    font-size: 30px;
+  }
+  .menu-card {
+    width: 95%;
+  }
+
+  /* Contact */
+  .contact-card {
+    width: 100%;
+    padding: 0 8px;
+    box-sizing: border-box;
+  }
+  input {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .select {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  iframe {
+    width: 100%;
+    height: 220px;
+  }
+
+  /* Reviews */
+  .client1,
+  .client2 {
+    display: none;
+  }
+  .client-icons {
+    display: none;
+  }
+
+  /* Footer */
+  .footer-section {
+    padding: 30px 16px;
+    gap: 30px;
+  }
+  .social {
+    height: 35px;
+    width: 35px;
+  }
+  .footer-main {
+    font-size: 24px;
+  }
+  .footer-main2 {
+    font-size: 28px;
   }
 }
